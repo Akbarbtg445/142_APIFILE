@@ -1,4 +1,4 @@
-﻿require('dotenv').config();
+require('dotenv').config();
 
 const development = {
     username: process.env.DB_USER,
@@ -6,7 +6,7 @@ const development = {
     database: process.env.DB_DATABASE,
     host: process.env.DB_HOST,
     port: process.env.DB_PORT,
-    dialect: process.env.DB_DIALECT
+    dialect: 'postgres'
 };
 
 module.exports = { development };
